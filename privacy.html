@@ -5,116 +5,72 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>นโยบายความเป็นส่วนตัว - Notemate</title>
   
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
-  
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  
-  <!-- SweetAlert2 -->
-  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-
   <style>
-    body {
-      font-family: 'Prompt', 'Inter', sans-serif;
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Prompt:wght@300;400;500;600&display=swap');
+
+    body { 
+      font-family: 'Prompt', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+      line-height: 1.6; 
+      color: #262626; 
+      max-width: 720px; 
+      margin: 0 auto; 
+      padding: 40px 20px; 
+      background-color: #fcfbfc;
+    }
+    h1 { 
+      color: #f43f5e; 
+      font-weight: 600;
+    }
+    h2 { 
+      font-size: 1.2rem; 
+      margin-top: 28px; 
+      color: #171717; 
+    }
+    footer { 
+      margin-top: 50px; 
+      padding-top: 20px; 
+      border-top: 1px solid #f0f0f0; 
+      font-size: 0.9rem; 
+      color: #737373; 
+    }
+    a { 
+      color: #f43f5e; 
+      text-decoration: none; 
+      font-weight: 500;
+    }
+    a:hover { 
+      text-decoration: underline; 
     }
   </style>
 </head>
-<body class="bg-[#fcfbfc] text-neutral-800 min-h-screen flex flex-col justify-between">
+<body>
+  <h1>นโยบายความเป็นส่วนตัวสำหรับ Notemate</h1>
+  <p><strong>มีผลบังคับใช้เมื่อวันที่:</strong> 7 ธันวาคม 2026</p>
 
-  <!-- Header / Navigation Bar -->
-  <header class="w-full bg-white border-b border-neutral-100 py-4 px-6 md:px-12 flex justify-between items-center sticky top-0 z-10 shadow-sm">
-    <a href="index.html" class="flex items-center gap-3">
-      <div class="bg-neutral-900 text-white p-2 rounded-xl shadow-sm">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
-      </div>
-      <span class="font-bold text-lg tracking-tight">Notemate</span>
-    </a>
-    <a href="index.html" class="text-sm font-medium text-pink-500 hover:text-pink-600 transition-colors flex items-center gap-1.5">
-      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round5" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
-      กลับสู่หน้าแรก
-    </a>
-  </header>
+  <p>นโยบายความเป็นส่วนตัวฉบับนี้อธิบายว่า <strong>Notemate</strong> ("เรา", "พวกเรา") เก็บรวบรวม ใช้ และปกป้องข้อมูลของคุณอย่างไรเมื่อคุณใช้งานแอปพลิเคชันของเรา</p>
 
-  <!-- Content Area -->
-  <main class="max-w-3xl w-full mx-auto px-6 py-10 flex-1">
-    <div class="bg-white border border-neutral-200/80 rounded-3xl p-8 md:p-12 shadow-sm">
-      
-      <h1 class="text-2xl md:text-3xl font-bold text-neutral-900 tracking-tight mb-2">นโยบายความเป็นส่วนตัว (Privacy Policy)</h1>
-      <p class="text-xs text-neutral-400 mb-8">มีผลบังคับใช้เมื่อวันที่: 7 ธันวาคม 2026</p>
+  <h2>1. ข้อมูลที่เราเก็บรวบรวม</h2>
+  <p>เมื่อคุณเข้าสู่ระบบ Notemate ผ่าน Google OAuth เราอาจเก็บรวบรวมข้อมูลพื้นฐานที่ Google จัดเตรียมให้ เช่น ชื่อ อีเมล และรูปโปรไฟล์ เพื่อวัตถุประสงค์ในการยืนยันตัวตนและการระบุบัญชีผู้ใช้เท่านั้น</p>
+  <p>นอกจากนี้ เรายังจัดเก็บเนื้อหา สมุดโน้ต และข้อมูลเอกสารที่คุณสร้างขึ้นภายในแอปพลิเคชัน</p>
 
-      <div class="space-y-6 text-sm text-neutral-600 leading-relaxed">
-        <p>
-          แอปพลิเคชัน <strong>Notemate</strong> ("พวกเรา", "พวกเรา", หรือ "แอปของเรา") ให้ความสำคัญกับความเป็นส่วนตัวของคุณ นโยบายความเป็นส่วนตัวฉบับนี้อธิบายถึงวิธีที่เราเก็บรวบรวม ใช้ และปกป้องข้อมูลของคุณเมื่อคุณใช้งานแอปพลิเคชันจดโน้ตของเรา
-        </p>
+  <h2>2. วิธีที่เราใช้ข้อมูลของคุณ</h2>
+  <ul>
+    <li>เพื่อยืนยันบัญชีผู้ใช้และให้คุณเข้าถึงสมุดโน้ตที่บันทึกไว้</li>
+    <li>เพื่อดูแลรักษา ปรับปรุง และแก้ไขปัญหาการทำงานของ Notemate</li>
+    <li>เรา<strong>ไม่</strong>ขาย ให้เช่า หรือแบ่งปันข้อมูลส่วนตัวหรือโน้ตของคุณให้แก่บุคคลภายนอกเพื่อวัตถุประสงค์ทางการตลาด</li>
+  </ul>
 
-        <section>
-          <h2 class="text-base font-semibold text-neutral-800 mb-2">1. ข้อมูลที่เราเก็บรวบรวม</h2>
-          <ul class="list-disc pl-5 space-y-1 text-neutral-600">
-            <li><strong>ข้อมูลบัญชีผู้ใช้:</strong> เมื่อคุณเข้าสู่ระบบผ่าน Google OAuth เราจะได้รับข้อมูลพื้นฐาน เช่น ชื่อ, อีเมล และรูปโปรไฟล์ เพื่อใช้สำหรับการยืนยันตัวตนเท่านั้น</li>
-            <li><strong>ข้อมูลเนื้อหาโน้ต:</strong> เนื้อหา สมุดโน้ต และไฟล์ PDF ต่างๆ ที่คุณสร้างหรืออัปโหลดเข้ามาเก็บไว้ในระบบ</li>
-          </ul>
-        </section>
+  <h2>3. ความปลอดภัยและการเก็บรักษาข้อมูล</h2>
+  <p>เราใช้มาตรการรักษาความปลอดภัยที่เหมาะสมเพื่อป้องกันข้อมูลของคุณจากการเข้าถึงโดยไม่ได้รับอนุญาต คุณสามารถขอลบข้อมูลบัญชีและข้อมูลที่เกี่ยวข้องได้ตลอดเวลาโดยติดต่อเรา</p>
 
-        <section>
-          <h2 class="text-base font-semibold text-neutral-800 mb-2">2. วิธีที่เราใช้ข้อมูลของคุณ</h2>
-          <p>เราใช้ข้อมูลที่เก็บรวบรวมเพื่อ:</p>
-          <ul class="list-disc pl-5 space-y-1 text-neutral-600 mt-1">
-            <li>ยืนยันตัวตนและอำนวยความสะดวกในการเข้าใช้งานสมุดโน้ตของคุณ</li>
-            <li>ซิงก์ข้อมูลระหว่างอุปกรณ์และบริการคลาวด์ของคุณ</li>
-            <li>ปรับปรุงและพัฒนาประสิทธิภาพของแอปพลิเคชันให้ดียิ่งขึ้น</li>
-          </ul>
-          <p class="mt-2">เรา<strong>ไม่</strong>ขาย เผยแพร่ หรือส่งต่อข้อมูลส่วนตัวของคุณให้แก่บุคคลภายนอกเพื่อวัตถุประสงค์ทางการตลาดเด็ดขาด</p>
-        </section>
+  <h2>4. นโยบายข้อมูลผู้ใช้บริการ Google API</h2>
+  <p>การใช้และการถ่ายโอนข้อมูลที่ได้รับจาก Google APIs ของ Notemate จะต้องสอดคล้องกับ <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">นโยบายข้อมูลผู้ใช้บริการ Google API (Google API Services User Data Policy)</a> รวมถึงข้อกำหนดการใช้งานแบบจำกัด (Limited Use)</p>
 
-        <section>
-          <h2 class="text-base font-semibold text-neutral-800 mb-2">3. ความปลอดภัยของข้อมูล</h2>
-          <p>เราใช้มาตรการรักษาความปลอดภัยที่เหมาะสมเพื่อป้องกันข้อมูลของคุณจากการเข้าถึง หรือการแก้ไขโดยไม่ได้รับอนุญาต คุณสามารถขอลบข้อมูลบัญชีและข้อมูลทั้งหมดของคุณได้ตลอดเวลา</p>
-        </section>
+  <h2>5. ติดต่อเรา</h2>
+  <p>หากคุณมีคำถามหรือข้อสงสัยเกี่ยวกับนโยบายความเป็นส่วนตัวนี้ สามารถติดต่อเราได้ที่: <strong>support@notemate.app</strong></p>
 
-        <section>
-          <h2 class="text-base font-semibold text-neutral-800 mb-2">4. นโยบายข้อมูลผู้ใช้ Google API</h2>
-          <p>การใช้และการถ่ายโอนข้อมูลที่ได้รับจาก Google APIs ของ Notemate จะต้องปฏิบัติตาม <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" class="text-pink-500 hover:underline">นโยบายข้อมูลผู้ใช้บริการ Google API (Google API Services User Data Policy)</a> รวมถึงข้อกำหนดการใช้งานแบบจำกัด (Limited Use)</p>
-        </section>
-
-        <section>
-          <h2 class="text-base font-semibold text-neutral-800 mb-2">5. ติดต่อเรา</h2>
-          <p>หากคุณมีคำถามหรือข้อสงสัยเกี่ยวกับนโยบายความเป็นส่วนตัวนี้ สามารถติดต่อเราได้ที่:</p>
-          <div class="mt-3">
-            <button onclick="showAlertContact()" class="bg-neutral-100 hover:bg-neutral-200 text-neutral-700 px-4 py-2 rounded-xl text-xs font-medium transition-all inline-flex items-center gap-2">
-              <svg class="w-4 h-4 text-pink-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-              ติดต่อทีมงานสนับสนุน
-            </button>
-          </div>
-        </section>
-
-      </div>
-
-    </div>
-  </main>
-
-  <!-- Footer -->
-  <footer class="w-full text-center py-6 text-xs text-neutral-400 border-t border-neutral-100 bg-white">
-    <p>&copy; 2026 Notemate. All rights reserved.</p>
+  <footer>
+    <p><a href="index.html">&larr; กลับสู่หน้าแรกของ Notemate</a></p>
   </footer>
-
-  <!-- Script สำหรับ SweetAlert2 -->
-  <script>
-    function showAlertContact() {
-      Swal.fire({
-        title: 'ติดต่อทีมงาน Notemate',
-        html: 'ส่งอีเมลหาเราได้ที่: <b class="text-pink-500">support@notemate.app</b>',
-        icon: 'info',
-        confirmButtonText: 'รับทราบ',
-        confirmButtonColor: '#f43f5e',
-        customClass: {
-          popup: 'rounded-2xl',
-          confirmButton: 'rounded-xl px-4 py-2'
-        }
-      });
-    }
-  </script>
 </body>
 </html>
